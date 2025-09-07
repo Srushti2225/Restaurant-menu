@@ -1,0 +1,102 @@
+/*f9a406*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html, body {
+  overflow-x: hidden; /* hide horizontal */
+  overflow-y: auto;   /* keep vertical scroll */
+}
+html{
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #121212;
+}
+
+.hero-text h1{
+  font-size : 3rem !important; 
+} 
+
+.menu-cards{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 400px));   
+  gap: 30px;  /* space between items */
+  margin: 90px auto;
+  padding-left : 40px;
+  justify-content: center;
+}
+
+.menu-cards .card{
+  display : flex;
+  flex-direction : column;
+  background-color: #1a1a1a;
+  box-shadow: 0 4px 20px #121212;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  max-width: 350px;
+  
+}
+.menu-cards .card:hover {
+  transform: translateY(-5px);
+}
+
+@media (max-width: 480px) {
+  .menu-cards {
+    grid-template-columns: 1fr; /* one card per row */
+    padding-left: 30px;         /* reduce padding */
+    padding-right: 30px;
+  }
+
+  .menu-cards .card {
+    max-width: 100%; /* allow full width */
+  }
+}
+
+.card-img{
+  position: relative;
+  height: 200px;
+  width : 100%;
+  overflow : hidden;
+}
+
+.card-img img{
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top : 0;
+  left : 0;
+  object-fit: cover;
+  object-position: center;
+}
+
+.card-content{
+  padding : 20px;
+}
+.card-content h3{
+  
+  color: white;
+  font-family: Playfair Display;
+  font-weight: 400;
+}
+
+.card-content p{
+  padding-top : 5px;
+  color : #bbb09b;
+  font-size: 1rem;
+  font-family: Poppins;
+  font-weight: 200;
+}
+
+.card-content h4{
+  padding-top : 12px;
+
+  padding-bottom: 10px;
+  color : #f9a406;
+  font-size: 1.3rem;
+  font-family: Playfair Display;
+}
+
